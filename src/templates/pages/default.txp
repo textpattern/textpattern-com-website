@@ -213,16 +213,16 @@ echo '<a class="count-bubble" rel="external" href="https://github.com/textpatter
             <div class="container">
                 <aside class="ads-area" itemscope itemtype="https://schema.org/WPAdBlock">
                     <header>Advertisements</header>
-                    <div class="ads">
-                        <a rel="external" href="https://www.digitalocean.com/?utm_source=opensource&amp;utm_campaign=textpattern" itemprop="url">
-                            <picture>
-                                <source srcset="/assets/img/com/digitalocean-300x250.avif, /assets/img/com/digitalocean-300x250@2x.avif 2x" type="image/avif">
-                                <source srcset="/assets/img/com/digitalocean-300x250.webp, /assets/img/com/digitalocean-300x250@2x.webp 2x" type="image/webp">
-                                <source srcset="/assets/img/com/digitalocean-300x250.png, /assets/img/com/digitalocean-300x250@2x.png 2x" type="image/png">
-                                <img loading="lazy" decoding="async" width="300" height="250" itemprop="image" alt="DigitalOcean" src="/assets/img/com/digitalocean-300x250.png">
-                            </picture>
-                        </a>
-                    </div>
+<!--                     <div class="ads"> -->
+<!--                         <a rel="external" href="https://www.digitalocean.com/?utm_source=opensource&amp;utm_campaign=textpattern" itemprop="url"> -->
+<!--                             <picture> -->
+<!--                                 <source srcset="/assets/img/com/digitalocean-300x250.avif, /assets/img/com/digitalocean-300x250@2x.avif 2x" type="image/avif"> -->
+<!--                                 <source srcset="/assets/img/com/digitalocean-300x250.webp, /assets/img/com/digitalocean-300x250@2x.webp 2x" type="image/webp"> -->
+<!--                                 <source srcset="/assets/img/com/digitalocean-300x250.png, /assets/img/com/digitalocean-300x250@2x.png 2x" type="image/png"> -->
+<!--                                 <img loading="lazy" decoding="async" width="300" height="250" itemprop="image" alt="DigitalOcean" src="/assets/img/com/digitalocean-300x250.png"> -->
+<!--                             </picture> -->
+<!--                         </a> -->
+<!--                     </div> -->
                     <div class="ads">
                         <a href="<txp:site_url />contact" itemprop="url" title="Want to advertise here? Please contact us to discuss.">
                             <picture>
